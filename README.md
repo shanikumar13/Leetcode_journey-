@@ -18,6 +18,7 @@ My Daily Leetcode Solutions And DSA learning journey :)
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0002-add-two-numbers) |
 | [2965-find-missing-and-repeated-values](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -64,4 +65,12 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0094-binary-tree-inorder-traversal) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
