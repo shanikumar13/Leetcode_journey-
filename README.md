@@ -27,6 +27,7 @@ My Daily Leetcode Solutions And DSA learning journey :)
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
@@ -69,6 +70,7 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0019-remove-nth-node-from-end-of-list) |
 ## Recursion
 |  |
 | ------- |
