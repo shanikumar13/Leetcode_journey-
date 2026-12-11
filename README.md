@@ -75,4 +75,8 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0002-add-two-numbers) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
