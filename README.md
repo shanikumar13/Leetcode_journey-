@@ -79,4 +79,5 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0175-combine-two-tables) |
+| [0176-second-highest-salary](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
