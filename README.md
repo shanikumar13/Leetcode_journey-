@@ -75,9 +75,18 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0010-regular-expression-matching) |
 ## Database
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0176-second-highest-salary) |
+## String
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0010-regular-expression-matching) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
