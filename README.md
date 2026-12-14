@@ -9,6 +9,7 @@ My Daily Leetcode Solutions And DSA learning journey :)
 | [0001-two-sum](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0001-two-sum) |
 | [0088-merge-sorted-array](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0287-find-the-duplicate-number) |
+| [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2965-find-missing-and-repeated-values](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -62,6 +63,7 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0094-binary-tree-inorder-traversal) |
+| [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -89,4 +91,20 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0010-regular-expression-matching) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
