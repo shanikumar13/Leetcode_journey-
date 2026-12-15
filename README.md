@@ -10,11 +10,13 @@ My Daily Leetcode Solutions And DSA learning journey :)
 | [0088-merge-sorted-array](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0287-find-the-duplicate-number) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
+| [2301-match-substring-after-replacement](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0001-two-sum) |
+| [2301-match-substring-after-replacement](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2301-match-substring-after-replacement) |
 | [2965-find-missing-and-repeated-values](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
@@ -87,6 +89,7 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/shanikumar13/Leetcode_journey-/tree/master/0010-regular-expression-matching) |
+| [2301-match-substring-after-replacement](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2301-match-substring-after-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -107,4 +110,8 @@ My Daily Leetcode Solutions And DSA learning journey :)
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/shanikumar13/Leetcode_journey-/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
